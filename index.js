@@ -1,5 +1,8 @@
 //Write your code here
 const products = ["Laptop","Phone","Headphones","Monitor"];
+function logFirstProduct(array){
+  console.log(array[0])
+}
 
 
 
