@@ -3,6 +3,10 @@ const products = ["Laptop","Phone","Headphones","Monitor"];
 function logFirstProduct(array){
   console.log(array[0])
 }
+function updateProductName(arrayIndex, newName){
+  products[arrayIndex] = newName;
+   
+}
 
 
 
