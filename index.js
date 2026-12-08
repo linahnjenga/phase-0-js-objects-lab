@@ -5,9 +5,10 @@ function logFirstProduct(array){
 }
 function updateProductName(arrayIndex, newName){
   products[arrayIndex] = newName;
-   
-}
 
+}function addProduct(productName){
+  products.push(productName);
+}
 
 
 //Needed for the tests to work. Don't modify
