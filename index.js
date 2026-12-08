@@ -9,6 +9,9 @@ function updateProductName(arrayIndex, newName){
 }function addProduct(productName){
   products.push(productName);
 }
+function removeLastProduct(){
+  products.pop()
+}
 
 
 //Needed for the tests to work. Don't modify
